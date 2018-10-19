@@ -2,7 +2,7 @@ Welcome to the Bus Factor Project 11 wiki!
 
 ## Documentation:
 
-* [Installation](InstallationDocumentation)
-* [Usage](UserDocumentation) 
-* [AI](AIDocumentation)
-* [Technical Documentation](TechnicalDocumentation)
+* [Installation](Installation Documentation)
+* [Usage](User Documentation) 
+* [AI](AI Documentation)
+* [Technical Documentation](Technical Documentation)
